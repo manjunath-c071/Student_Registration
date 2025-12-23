@@ -1,0 +1,82 @@
+* {
+    margin: 0px;
+    padding: 0px;
+    font-family: Arial, sans-serif;
+    box-sizing: border-box;
+}
+
+body {
+    background: #e9f1ff;
+    display: flex;
+    justify-content: center;
+    padding: 10px;   
+    margin-top: 15%;
+}
+
+.container {
+    max-width: 900px;
+    width: 100%;
+}
+form {
+    display: flex;
+    gap: 0;        
+}
+
+
+.card {
+    background: #ffffff;
+    padding: 25px;
+    border-top-left-radius: 12px;
+    border-bottom-left-radius: 12px;
+}
+
+.card.blue {
+    background: #0c52ff;
+    color: white;
+    padding: 30px;
+    border-radius: 0%;
+    border-top-right-radius: 12px;
+    border-bottom-right-radius: 12px;
+}
+
+.card h2 {
+    margin-bottom: 15px;
+}
+
+input, select {
+    width: 100%;
+    padding: 12px;
+    margin: 8px 0;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+}
+
+.row {
+    display: flex;
+    gap: 10px;
+}
+
+.card.blue input,
+.card.blue select {
+    border: none;
+}
+
+button {
+    width: 100%;
+    padding: 12px;
+    background: white;
+    color: #0c52ff;
+    border: none;
+    font-weight: bold;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.terms {
+    display: block;
+    font-size: 14px;
+    margin: none;
+    display: flex;
+    justify-content: space-between;
+    
+}

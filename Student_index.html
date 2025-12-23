@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Student_Registration_Form</title>
+    <link rel="stylesheet" href="assets/style.css" />
+  </head>
+  <body>
+    
+
+    <div class="container">
+       <form id="studentForm">
+
+        <!-- GENERAL INFORMATION -->
+        <div class="card">
+          <h2>General Information</h2>
+
+          <select id="title">
+            <option value="">Title</option>
+            <option>Mr</option>
+            <option>Ms</option>
+            <option>Mrs</option>
+          </select>
+
+          <div class="row">
+            <input type="text" id="firstName" placeholder="First Name" />
+            <input type="text" id="lastName" placeholder="Last Name" />
+          </div>
+
+          <select id="S_Position">
+            <option value="">Position</option>
+            <option>Software Developer</option>
+            <option>Accountant</option>
+            <option>HR Manager</option>
+          </select>
+
+          <input type="text" id="Position" placeholder="Position" />
+
+          <div class="row">
+            <input type="text" id="Bussines" placeholder="Business Arena" />
+            <select id="Employees">
+              <option value="">Employees</option>
+              <option>Executive</option>
+              <option>Management</option>
+              <option>Operational</option>
+            </select>
+          </div>
+        </div>
+
+        <!-- CONTACT DETAILS -->
+        <div class="card blue">
+          <h2>Contact Details</h2>
+
+          <input type="text" id="street" placeholder="Street + Nr" />
+          <input type="text" id="additionalInfo" placeholder="Additional Information" />
+
+          <div class="row">
+            <input type="text" id="zipcode" placeholder="Zip Code" />
+            <input type="text" id="place" placeholder="Place" />
+          </div>
+
+          <input type="text" id="country" placeholder="Country" />
+
+          <div class="row">
+            <input type="text" id="code" placeholder="Code +" />
+            <input type="text" id="phone" placeholder="Phone Number" />
+          </div>
+
+          <input type="email" id="Email" placeholder="Your Email" />
+
+          <label class="terms" >
+            <input type="checkbox" id="terms" />I accept the <a href="">Terms and conditions.</a>
+            
+          </label>
+
+          <button type="submit">REGISTER</button>
+        </div>
+
+      </form>
+    </div>
+    <script src="assets/Reg.js"></script>
+  </body>
+</html>
